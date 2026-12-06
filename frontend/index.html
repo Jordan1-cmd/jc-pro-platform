@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JC PRO — Plataforma Exclusiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #0a0a0a; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+    .login-card { background: #fff; border-radius: 20px; padding: 48px 40px; width: 100%; max-width: 420px; box-shadow: 0 25px 60px rgba(0,0,0,0.5); }
+    .logo-icon { width: 60px; height: 60px; margin: 0 auto 16px; background: #0a0a0a; border-radius: 14px; display: flex; align-items: center; justify-content: center; color: #d4af37; font-size: 22px; font-weight: 800; }
+    .login-logo { text-align: center; margin-bottom: 36px; }
+    .login-logo h1 { font-size: 28px; font-weight: 800; color: #0a0a0a; letter-spacing: 2px; margin-bottom: 6px; }
+    .login-logo p { color: #888; font-size: 13px; font-weight: 500; }
+    .input-field { margin-bottom: 18px; }
+    .input-field label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: #1a1d23; }
+    .input-field input { width: 100%; padding: 13px 15px; background: #f5f6f8; border: 1.5px solid transparent; border-radius: 9px; font-size: 14px; color: #1a1d23; transition: all 0.2s; font-family: inherit; }
+    .input-field input:focus { outline: none; background: #fff; border-color: #d4af37; box-shadow: 0 0 0 3px rgba(212,175,55,0.1); }
+    .btn-submit { width: 100%; padding: 15px; background: #0a0a0a; color: #d4af37; border: none; border-radius: 9px; font-size: 14px; font-weight: 700; cursor: pointer; transition: all 0.2s; font-family: inherit; margin-top: 6px; }
+    .btn-submit:hover { background: #d4af37; color: #0a0a0a; }
+    .login-footer { text-align: center; margin-top: 24px; color: #888; font-size: 13px; }
+    .alert-box { padding: 12px; border-radius: 9px; margin-bottom: 18px; font-size: 13px; font-weight: 500; }
+    .alert-error { background: #fee; color: #c33; border: 1px solid #fcc; }
+  </style>
+</head>
+<body>
+  <div class="login-card">
+    <div class="login-logo">
+      <div class="logo-icon">JC</div>
+      <h1>JC PRO</h1>
+      <p>Plataforma exclusiva de trading</p>
+    </div>
+    <div id="alerta"></div>
+    <form id="formLogin">
+      <div class="input-field">
+        <label>Correo electrónico</label>
+        <input type="email" id="email" required placeholder="nombre@correo.com">
+      </div>
+      <div class="input-field">
+        <label>Contraseña</label>
+        <input type="password" id="password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn-submit">Iniciar sesión</button>
+    </form>
+    <p class="login-footer">¿No tienes acceso? Contacta al administrador</p>
+  </div>
+  <script src="js/login.js"></script>
+</body>
+</html>
