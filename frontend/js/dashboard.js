@@ -25,7 +25,6 @@ function marcarActivo(el) {
   if (el) el.classList.add('active');
 }
 
-// ===== BOTÓN WHATSAPP DINÁMICO =====
 const WHATSAPP_NUM = '593994942079';
 
 function btnWhatsApp(mensaje, etiqueta = 'Contactar por WhatsApp') {
@@ -38,7 +37,6 @@ function cargarSeccion(seccion, el) {
   const t = document.getElementById('topbarTitle');
   marcarActivo(el);
 
-  // ============ DASHBOARD ============
   if (seccion === 'dashboard') {
     t.textContent = 'Dashboard';
     c.innerHTML = `
@@ -147,7 +145,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ INDICADOR ============
   if (seccion === 'indicador') {
     t.textContent = 'Indicador TradingView';
     c.innerHTML = `
@@ -167,7 +164,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ DASHBOARD TRADING ============
   if (seccion === 'dashboardtrading') {
     t.textContent = 'Dashboard de Trading';
     c.innerHTML = `
@@ -182,7 +178,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ CALCULADORA ============
   if (seccion === 'calculadora') {
     t.textContent = 'Calculadora Excel';
     c.innerHTML = `
@@ -197,7 +192,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ WHATSAPP ============
   if (seccion === 'whatsapp') {
     t.textContent = 'Grupo WhatsApp';
     c.innerHTML = `
@@ -216,7 +210,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ NETWORK ============
   if (seccion === 'network') {
     t.textContent = 'Network Marketing';
     c.innerHTML = `
@@ -231,7 +224,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ EXNESS ============
   if (seccion === 'exness') {
     t.textContent = 'Panel Exness';
     c.innerHTML = `
@@ -245,7 +237,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ EDUCACIÓN ============
   if (seccion === 'educacion') {
     t.textContent = 'Educación';
     c.innerHTML = `
@@ -260,7 +251,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ REGLAS ============
   if (seccion === 'reglas') {
     t.textContent = 'Reglas del Indicador';
     c.innerHTML = `
@@ -333,7 +323,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ REGLAS DE ORO ============
   if (seccion === 'reglasoro') {
     t.textContent = '5 Reglas de Oro';
     c.innerHTML = `
@@ -368,7 +357,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ SUSCRIPCIÓN ============
   if (seccion === 'suscripcion') {
     t.textContent = 'Mi Suscripción';
     c.innerHTML = `
@@ -387,7 +375,6 @@ function cargarSeccion(seccion, el) {
     `;
   }
 
-  // ============ SOPORTE ============
   if (seccion === 'soporte') {
     t.textContent = 'Soporte';
     c.innerHTML = `

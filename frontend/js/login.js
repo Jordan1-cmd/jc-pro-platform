@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://jc-pro-platform.onrender.com/api';
 
 document.getElementById('formLogin').addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -20,7 +20,7 @@ document.getElementById('formLogin').addEventListener('submit', async (e) => {
     const data = await res.json();
     
     if (!res.ok) {
-      alerta.innerHTML = `<div class="alerta alerta-error">${data.mensaje}</div>`;
+      alerta.innerHTML = `<div class="alert-box alert-error">${data.mensaje}</div>`;
       btn.disabled = false;
       btn.textContent = 'Iniciar sesión';
       return;
@@ -35,7 +35,7 @@ document.getElementById('formLogin').addEventListener('submit', async (e) => {
       window.location.href = 'dashboard.html';
     }
   } catch (error) {
-    alerta.innerHTML = `<div class="alerta alerta-error">Error de conexión con el servidor</div>`;
+    alerta.innerHTML = `<div class="alert-box alert-error">Error de conexión con el servidor</div>`;
     btn.disabled = false;
     btn.textContent = 'Iniciar sesión';
   }
